@@ -1,0 +1,12 @@
+GMCoinInvoice contains this work of others:
+
+- The demo's QR codes are drawn by GMQRCode by Kaguva Games (scripts GMQRCode and GMQRCode_draw, shader shd_qrcode),
+  under the same licence as this project.
+
+- The demo's font picture (source/GMCoinInvoice_gml/fonts/fnt_ui) is made from Noto Sans,
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic),
+  under the SIL Open Font License 1.1 (text: https://openfontlicense.org). The extension itself doesn't need it.
+
+Not included: BTCPay Server, Coinbase's and NOWPayments' software. The server example only talks to their public interfaces and was
+written from their public documents. BTCPay Server, Coinbase, NOWPayments and the coins' names belong to their owners.
+This project isn't made or approved by them.

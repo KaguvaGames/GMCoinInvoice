@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMCoinInvoice",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMCoinInvoice",
+  "parent":{"name":"GMCoinInvoice","path":"folders/GMCoinInvoice.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,5 @@
+{
+  "gems_small": { "title": "Bag of gems", "details": "100 gems", "price": "0.99", "currency": "USD", "gives": { "gems": 100 } },
+  "gems_big": { "title": "Chest of gems", "details": "1200 gems", "price": "9.99", "currency": "USD", "gives": { "gems": 1200 } },
+  "hat": { "title": "Wizard hat", "details": "For your hero", "price": "2.50", "currency": "USD", "gives": { "hat": 1 } }
+}
