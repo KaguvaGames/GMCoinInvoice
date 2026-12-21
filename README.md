@@ -32,6 +32,11 @@ Buying things in a GameMaker game with cryptocurrency, through the developer's o
 
 **Not tried:** real services, their test places, and real payments. No account was made and no coin was sent. The adapters were written from the services' public documents and tested against stand-ins. Real phones were not tried either.
 
+## Support
+
+GMCoinInvoice is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free to use, also in games you sell: put "Uses GMCoinInvoice by Kaguva Games" in the credits. See [LICENSE](LICENSE) and [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt). This project isn't made or approved by the payment services named here.
