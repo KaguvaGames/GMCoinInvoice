@@ -13,6 +13,19 @@ Buying things in a GameMaker game with cryptocurrency, through the developer's o
 
 [Guide](docs/GUIDE.md) with every function, the store rules and what stays your job. [Payment services](docs/SERVICES.md) compared. [Server](server/README.md).
 
+## When to use it
+
+**A good choice for:**
+
+- Games on your own website that accept cryptocurrency through your own server and a payment service.
+- Keeping risk out of the game: it holds no wallet and no secret key, and it can't send money.
+
+**Better with something else:**
+
+- Phone and Steam games: the App Store and Steam don't allow this for things in a game, and Google Play limits it. Use their own payments.
+- Developers without a server or time for taxes, refunds and the laws of each country: those stay your job.
+- Taking money right away: no real payment has been tried yet. Test with small amounts and ask an expert about the rules.
+
 ## Try it
 
 1. Start the pretend shop: `COININVOICE_PRETEND=yes node server/pretend.mjs` (PowerShell: `$env:COININVOICE_PRETEND = "yes"`, then `node server/pretend.mjs`).
