@@ -1,6 +1,6 @@
 GMCoinInvoice contains this work of others:
 
-- The demo's QR codes are drawn by GMQRCode by Kaguva Games (scripts GMQRCode and GMQRCode_draw, shader shd_qrcode),
+- The demo's QR codes are drawn by GMQRCode by Kaguva (scripts GMQRCode and GMQRCode_draw, shader shd_qrcode),
   under the same licence as this project.
 
 - The demo's font picture (source/GMCoinInvoice_gml/fonts/fnt_ui) is made from Noto Sans,
